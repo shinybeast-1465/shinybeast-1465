@@ -1,6 +1,6 @@
-# Hi, I'm shinybeast-1465
+#
 
-I build lightweight **API integrations**, **webhook automations**, and **Google Apps Script** workflows—connecting tools like **Solidarity Tech**, **Mattermost**, and **Google Workspace**.
+focus on lightweight **API integrations**, **webhook automations**, and **Google Apps Script** workflows—connecting tools like **Solidarity Tech**, **Mattermost**, and **Google Workspace**.
 
 ---
 
